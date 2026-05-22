@@ -86,4 +86,4 @@ It showcases my learning journey from basic to advanced JS concepts.
 - Array Manipulation Exercises
 - String Manipulation Exercises
 - Math and Logic Problems
-- Mini coding challenges (factorial, largest number, sum of digits, etc.)
+- Mini coding challenges (factorial, largest number, sum of digits, etc)
